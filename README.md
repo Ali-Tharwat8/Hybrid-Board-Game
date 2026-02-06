@@ -16,12 +16,6 @@ This project is built in **C++** and features a clean modular architecture and i
 
 ---
 
-## 📸 Demo
-
-*(Screenshots will appear here if available – run the game to see it in action!)*  
-
----
-
 ## 🛠️ Project Structure
 
 - **ApplicationManager** → Controls the entire game flow  
