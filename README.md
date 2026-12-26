@@ -140,7 +140,9 @@ Hybrid-Board-Game/
 <div align="center">
 <table>
 <tr>
-<td align="center"><a href="https://github.com/Ali-Tharwat8"><img src="https://github.com/Ali-Tharwat8.png?size=96" width="64" height="64" alt="Ali Tharwat"/><br/><sub><b>Ali Tharwat</b></sub></a><br/><sub><code>@Ali-Tharwat8</code><br/>Co-Developer · 3-Member Team</sub></td>
+<td align="center"><a href="https://github.com/Ali-Tharwat8"><img src="https://github.com/Ali-Tharwat8.png?size=96" width="64" height="64" alt="Ali Tharwat"/><br/><sub><b>Ali Tharwat</b></sub></a><br/><sub><code>@Ali-Tharwat8</code></sub></td>
+<td align="center"><a href="https://github.com/HabibaMahmoud2005"><img src="https://github.com/HabibaMahmoud2005.png?size=96" width="64" height="64" alt="Habiba Mahmoud"/><br/><sub><b>Habiba Mahmoud</b></sub></a><br/><sub><code>@HabibaMahmoud2005</code></sub></td>
+<td align="center"><a href="https://github.com/AhmedMaged239"><img src="https://github.com/AhmedMaged239.png?size=96" width="64" height="64" alt="Ahmed Maged"/><br/><sub><b>Ahmed Maged</b></sub></a><br/><sub><code>@AhmedMaged239</code></sub></td>
 </tr>
 </table>
 </div>
